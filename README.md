@@ -6,4 +6,5 @@ Reports live in [`reports/`](reports/) as `YYYY-MM-DD-nasdaq-regime-bias.md`.
 
 | Date | Regime | Bias | Confidence |
 |---|---|---|---|
+| [2026-12-01](reports/2026-12-01-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally, testing resistance | Mildly bullish (buy shallow dips; event-heavy US session) | Low (~52–55%) |
 | [2026-11-30](reports/2026-11-30-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally | Tactically bullish (buy dips) | Low–moderate (~55%) |
