@@ -6,4 +6,5 @@ Reports live in [`reports/`](reports/) as `YYYY-MM-DD-nasdaq-regime-bias.md`.
 
 | Date | Regime | Bias | Confidence |
 |---|---|---|---|
+| [2026-12-04](reports/2026-12-04-nasdaq-regime-bias.md) | Hawkish tightening + AI-demand shock (relief rally stalling) | Bearish tilt (sell rallies; NFP binary) | Low (~55%) |
 | [2026-11-30](reports/2026-11-30-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally | Tactically bullish (buy dips) | Low–moderate (~55%) |
