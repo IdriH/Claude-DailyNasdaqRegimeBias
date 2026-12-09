@@ -16,3 +16,11 @@ Reports live in [`reports/`](reports/) as `YYYY-MM-DD-nasdaq-regime-bias.md`.
 | [2026-12-02](reports/2026-12-02-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally; rates–equity divergence (10y >5%) | Neutral, mild bearish tilt for London (let ADP decide) | Low (~50–52%) |
 | [2026-12-01](reports/2026-12-01-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally, testing resistance | Mildly bullish (buy shallow dips; event-heavy US session) | Low (~52–55%) |
 | [2026-11-30](reports/2026-11-30-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally | Tactically bullish (buy dips) | Low–moderate (~55%) |
+
+## DAX 40 pre-open reports
+
+Decision-tree regime reports for the DAX 40 (Xetra cash, FDAX/FDXM) ahead of the 09:00 CET Xetra open. Reports live in [`reports/`](reports/) as `YYYY-MM-DD-dax40-regime-bias.md`.
+
+| Date | Regime | Bias | Confidence | Previous call result |
+|---|---|---|---|---|
+| [2026-12-09](reports/2026-12-09-dax40-regime-bias.md) | Event-wait range (stagflationary, hawkish-tightening backdrop) | Neutral, slight bullish tilt: fade gap into 25,940–26,000, buy dips 25,710–25,650 | Low (~55%) | n/a: first DAX report (hit rate 0/0) |
