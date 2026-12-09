@@ -7,4 +7,12 @@ Reports live in [`reports/`](reports/) as `YYYY-MM-DD-nasdaq-regime-bias.md`.
 | Date | Regime | Bias | Confidence |
 |---|---|---|---|
 | [2026-12-09](reports/2026-12-09-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-credibility shock (pre-FOMC consolidation) | Neutral-to-mildly bearish (fade strength into FOMC) | Low (~52%) |
+| [2026-12-08](reports/2026-12-08-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-credibility shock (relief rally failed) | Mildly bearish (sell rallies into 23,950–24,190; no shorts near 23,585 pre-Fed) | Low (~55%) |
+| [2026-12-07](reports/2026-12-07-nasdaq-regime-bias.md) | Hawkish-tightening bear market + widening Nvidia governance/export shock | Bearish, sell rallies (don't chase the gap) | Moderate (~58%) |
+| [2026-12-06](reports/2026-12-06-nasdaq-regime-bias.md) (for Mon 7 Dec) | Hawkish-tightening bear market with idiosyncratic AI shock (relief rally failed) | Bearish / sell rallies | Low–moderate (~55%) |
+| [2026-12-05](reports/2026-12-05-nasdaq-regime-bias.md) | Hawkish-tightening bear market; relief rally failed (NVDA 10-Q delay, OpenAI revenue miss) | Tactically bearish (sell rallies into FOMC) | Low–moderate (~55%) |
+| [2026-12-04](reports/2026-12-04-nasdaq-regime-bias.md) | Hawkish tightening + AI-demand shock (relief rally stalling) | Bearish tilt (sell rallies; NFP binary) | Low (~55%) |
+| [2026-12-03](reports/2026-12-03-nasdaq-regime-bias.md) | Hawkish bear-market rally stalling; rates/price divergence (10y >5%) | Neutral, bearish tilt (fade strength into Huang hearing) | Low (~52%) |
+| [2026-12-02](reports/2026-12-02-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally; rates–equity divergence (10y >5%) | Neutral, mild bearish tilt for London (let ADP decide) | Low (~50–52%) |
+| [2026-12-01](reports/2026-12-01-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally, testing resistance | Mildly bullish (buy shallow dips; event-heavy US session) | Low (~52–55%) |
 | [2026-11-30](reports/2026-11-30-nasdaq-regime-bias.md) | Hawkish-tightening bear-market relief rally | Tactically bullish (buy dips) | Low–moderate (~55%) |
