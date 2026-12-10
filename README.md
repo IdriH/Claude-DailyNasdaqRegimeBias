@@ -24,4 +24,5 @@ Decision-tree regime reports for the DAX 40 (Xetra cash, FDAX/FDXM) ahead of the
 
 | Date | Regime | Bias | Confidence | Previous call result |
 |---|---|---|---|---|
+| [2026-12-10](reports/2026-12-10-dax40-regime-bias.md) | Hawkish-tightening backdrop, event-wait range before US CPI (DAX follows US/global risk) | Neutral, mild bearish tilt: sell rallies into 25,990–26,075; no shorts below 25,850 before 14:30 CPI | Low (~53%) | Hit: closed 25,975 (+0.84%) inside the 25,650–26,000 band; 26,066 exceeded intraday only (hit rate 1/1) |
 | [2026-12-09](reports/2026-12-09-dax40-regime-bias.md) | Event-wait range (stagflationary, hawkish-tightening backdrop) | Neutral, slight bullish tilt: fade gap into 25,940–26,000, buy dips 25,710–25,650 | Low (~55%) | n/a: first DAX report (hit rate 0/0) |
