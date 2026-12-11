@@ -6,6 +6,7 @@ Reports live in [`reports/`](reports/) as `YYYY-MM-DD-nasdaq-regime-bias.md`.
 
 | Date | Regime | Bias | Confidence |
 |---|---|---|---|
+| [2026-12-11](reports/2026-12-11-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-financing shock, disorderly leg lower (Composite −3% to 23,334 below gap fill; Jan hike ≈80% priced; VIX ≈26) | Bearish, sell rallies into 23,450–23,590; no new shorts below ~23,050 pre-US open | Low–moderate (~56%) |
 | [2026-12-10](reports/2026-12-10-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-credibility/financing shock (hawkish dots, Nscale pause, NVDA probes) | Mildly bearish (sell bounces into 23,830–23,950; no new shorts below ~23,600 before CPI) | Low (~55%) |
 | [2026-12-09](reports/2026-12-09-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-credibility shock (pre-FOMC consolidation) | Neutral-to-mildly bearish (fade strength into FOMC) | Low (~52%) |
 | [2026-12-08](reports/2026-12-08-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-credibility shock (relief rally failed) | Mildly bearish (sell rallies into 23,950–24,190; no shorts near 23,585 pre-Fed) | Low (~55%) |
