@@ -6,6 +6,7 @@ Reports live in [`reports/`](reports/) as `YYYY-MM-DD-nasdaq-regime-bias.md`.
 
 | Date | Regime | Bias | Confidence |
 |---|---|---|---|
+| [2026-12-12](reports/2026-12-12-nasdaq-regime-bias.md) (for Mon 14 Dec) | Hawkish-tightening bear market + AI-financing shock; oversold relief bounce stalled at the 23,586 pivot (Composite +1.1% to ≈23,586 on an oil plunge; Jan hike ≈80%; VIX 23.25; Oracle Mon AMC) | Neutral, bearish tilt: fade 23,700–23,830; no new shorts below ≈23,330 before Oracle | Low (~52%) |
 | [2026-12-11](reports/2026-12-11-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-financing shock, disorderly leg lower (Composite −3% to 23,334 below gap fill; Jan hike ≈80% priced; VIX ≈26) | Bearish, sell rallies into 23,450–23,590; no new shorts below ~23,050 pre-US open | Low–moderate (~56%) |
 | [2026-12-10](reports/2026-12-10-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-credibility/financing shock (hawkish dots, Nscale pause, NVDA probes) | Mildly bearish (sell bounces into 23,830–23,950; no new shorts below ~23,600 before CPI) | Low (~55%) |
 | [2026-12-09](reports/2026-12-09-nasdaq-regime-bias.md) | Hawkish-tightening bear market + AI-credibility shock (pre-FOMC consolidation) | Neutral-to-mildly bearish (fade strength into FOMC) | Low (~52%) |
